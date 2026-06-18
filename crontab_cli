@@ -1,0 +1,1 @@
+0 0 * * * cd /home/xxxx/apstra_backup && .venv/bin/python apstra_backup.py >> logs/backup.log 2>&1
